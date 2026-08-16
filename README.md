@@ -18,14 +18,14 @@ Bash script to bulk-check host reachability via ping, logging success/failed sta
 
 ```bash
 chmod +x ping_test.sh
-./check.sh
+./ping_test.sh
 ```
 
 The script reads entries from `hosts.txt` (one per line) and appends results to `logs.txt`.
 
 ## Input Format
 
-**file.txt**
+**hosts.txt**
 ```
 8.8.8.8
 1.1.1.1
